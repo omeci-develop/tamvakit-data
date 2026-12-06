@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-09-06T21:30:00Z",
+  "generated": "2026-12-06T14:30:00Z",
   "authority": "diyanet",
   "source": "Diyanet İşleri Başkanlığı — Dinî Günler Listesi",
   "sourceUrl": "https://vakithesaplama.diyanet.gov.tr/dinigunler.php",
@@ -31,7 +31,21 @@
     { "kind": "mevlid",         "date": "2027-08-13", "hijriYear": 1449 },
     { "kind": "ucAylar",        "date": "2027-11-29", "hijriYear": 1449 },
     { "kind": "regaib",         "date": "2027-12-02", "hijriYear": 1449 },
-    { "kind": "mirac",          "date": "2027-12-24", "hijriYear": 1449 }
+    { "kind": "mirac",          "date": "2027-12-24", "hijriYear": 1449 },
+    { "kind": "berat",          "date": "2028-01-11", "hijriYear": 1449 },
+    { "kind": "ramazan",        "date": "2028-01-28", "hijriYear": 1449 },
+    { "kind": "kadir",          "date": "2028-02-22", "hijriYear": 1449 },
+    { "kind": "arefeRamazan",   "date": "2028-02-25", "hijriYear": 1449 },
+    { "kind": "ramazanBayrami", "date": "2028-02-26", "hijriYear": 1449, "days": 3 },
+    { "kind": "arefeKurban",    "date": "2028-05-04", "hijriYear": 1449 },
+    { "kind": "kurbanBayrami",  "date": "2028-05-05", "hijriYear": 1449, "days": 4 },
+    { "kind": "hicriYilbasi",   "date": "2028-05-25", "hijriYear": 1450 },
+    { "kind": "asure",          "date": "2028-06-03", "hijriYear": 1450 },
+    { "kind": "mevlid",         "date": "2028-08-02", "hijriYear": 1450 },
+    { "kind": "ucAylar",        "date": "2028-11-18", "hijriYear": 1450 },
+    { "kind": "regaib",         "date": "2028-11-23", "hijriYear": 1450 },
+    { "kind": "mirac",          "date": "2028-12-13", "hijriYear": 1450 },
+    { "kind": "berat",          "date": "2028-12-30", "hijriYear": 1450 }
   ],
   "info": {
     "regaib": {
