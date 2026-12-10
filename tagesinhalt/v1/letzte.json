@@ -2,6 +2,25 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-10T23:07:30Z",
+   "ayet": {
+    "fundstelle": "(Tevbe, 9/18)",
+    "text": "\"Allah'ın mescitlerini, ancak Allah'a ve ahiret gününe inanan, namazı dosdoğru kılan, zekâtı veren ve Allah'tan başkasından korkmayan kimseler imar eder. İşte onların doğru yolu bulanlardan olmaları umulur.\""
+   },
+   "datum": "2026-12-11",
+   "dua": {
+    "fundstelle": "Arif Nihat ASYA",
+    "text": "\"Bizi sen sevgisiz,susuz,havasız; Ve vatansız bırakma Allah'ım!\nMüslümanlıkla yoğrulan yurdu, Müslümansız bırakma Allah'ım!\""
+   },
+   "hadis": {
+    "fundstelle": "(Müslim, “Cennet”, 83-84)",
+    "text": "“Nasıl yaşarsanız öyle ölürsünüz. Nasıl ölürseniz öyle dirilirsiniz!”"
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 345
+  },
+  {
    "abgerufen": "2026-12-10T14:37:09Z",
    "ayet": {
     "fundstelle": "(Tevbe, 9/119)",
