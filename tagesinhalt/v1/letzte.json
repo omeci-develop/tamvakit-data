@@ -2,6 +2,21 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-12T22:29:31Z",
+   "ayet": {
+    "fundstelle": "(Tevbe, 9/72)",
+    "text": "\"Allah mü'min erkeklere ve mü'min kadınlara, ebedi olarak kalacakları, içinden ırmaklar akan cennetler ve Adn cennetlerinde çok güzel köşkler vadetti. Allah'ın rızası ise, bunların hepsinden daha büyüktür. İşte bu büyük başarıdır.\""
+   },
+   "datum": "2026-12-13",
+   "hadis": {
+    "fundstelle": "(Tirmizî, “Birr”, 55; Darimî, “Rikak”, 74)",
+    "text": "“Nerede olursan ol, Allah’a karşı sorumluluk bilinciyle yaşa! Kötülüğün peşine hemen onu yok edecek bir iyilik yap! İnsanlara güzel ahlakla muamele et!”"
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 347
+  },
+  {
    "abgerufen": "2026-12-11T23:45:28Z",
    "ayet": {
     "fundstelle": "(Tevbe, 9/20)",
