@@ -2,6 +2,21 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-15T02:11:39Z",
+   "ayet": {
+    "fundstelle": "(Yâsîn, 36/12)",
+    "text": "\"Şüphesiz biz, ölüleri mutlaka diriltiriz. Onların yaptıklarını ve bıraktıkları eserlerini yazarız. Biz her şeyi apaçık bir kitapta (Levh-i Mahfuz'da) bir bir kaydetmişizdir.\""
+   },
+   "datum": "2026-12-15",
+   "hadis": {
+    "fundstelle": "(Buhârî, \"Edeb\",13)",
+    "text": "“Rahim (akrabalık), Allah’ın rahmetinin eserlerindendir. Kim bu bağı koparmazsa, Allah ona merhamet eder. Kim onu koparırsa, Allah’da ondan ihsan ve rahmetini keser.”"
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 349
+  },
+  {
    "abgerufen": "2026-12-13T21:56:42Z",
    "ayet": {
     "fundstelle": "(Vâkıa, 56/77-80)",
