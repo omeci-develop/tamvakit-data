@@ -2,6 +2,21 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-17T06:08:57Z",
+   "ayet": {
+    "fundstelle": "(Yâsîn, 36/83)",
+    "text": "\"Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir! Siz yalnız O'na döndürüleceksiniz.\""
+   },
+   "datum": "2026-12-17",
+   "hadis": {
+    "fundstelle": "(Buhârî, “Cenâiz”, 32)",
+    "text": "“Sabır, musibetle karşılaştığın ilk anda tahammül edebilmektir.”"
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 351
+  },
+  {
    "abgerufen": "2026-12-16T02:28:44Z",
    "ayet": {
     "fundstelle": "(Yâsîn, 36/54)",
