@@ -55,6 +55,50 @@
         "tr": {
           "review": "belegt",
           "body": "Regaib Kandili, Recep ayının ilk cuma gecesidir ve üç ayların (Recep, Şaban, Ramazan) başlangıcını haber verir. Diyanet, bu geceye özgü sahih bir namaz veya ibadet şekli bulunmadığını belirtir; müminler geceyi tövbe, dua, Kur'an tilaveti ve nafile ibadetle değerlendirir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die Nacht von Regaib ist die Nacht, die den ersten Freitag des Monats Radschab empfängt, und kündigt den Beginn der „drei gesegneten Monate“ (Radschab, Schaban, Ramadan) an. Das türkische Amt für religiöse Angelegenheiten (Diyanet) stellt fest, dass für diese Nacht keine bestimmte, authentisch überlieferte Gebets- oder Andachtsform vorgeschrieben ist; Gläubige verbringen sie mit Reue (Tawba), Bittgebet, Koranrezitation und freiwilligen Andachten."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Night of Ragaib (Laylat al-Raghaib) is the first Friday night of the month of Rajab and marks the beginning of the “three blessed months” (Rajab, Sha'ban, and Ramadan). The Presidency of Religious Affairs of Türkiye (Diyanet) states that there is no authentically transmitted prayer or act of worship specifically prescribed for this night. Believers spend it in repentance, supplication, Qur'an recitation, and voluntary acts of worship."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La nuit de Regaïb est la première nuit de vendredi du mois de Rajab et annonce le début des « trois mois bénis » (Rajab, Cha'ban, Ramadan). La Diyanet (Direction des affaires religieuses de Turquie) indique qu'aucune prière ni forme de dévotion authentiquement rapportée n'est spécifiquement prescrite pour cette nuit ; les croyants la consacrent au repentir, à l'invocation, à la récitation du Coran et aux dévotions surérogatoires."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Ночь Регаиб — это ночь на первую пятницу месяца Раджаб, возвещающая начало «трёх благословенных месяцев» (Раджаб, Шаабан, Рамадан). Диянет (Управление по делам религии Турции) отмечает, что для этой ночи нет достоверно переданной особой молитвы или формы поклонения; верующие проводят её в покаянии, мольбе (дуа), чтении Корана и добровольном поклонении."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "ليلة الرغائب هي أول ليلة جمعة من شهر رجب، وتُبشِّر ببداية الأشهر الثلاثة المباركة (رجب وشعبان ورمضان). وتذكر ديانت (رئاسة الشؤون الدينية التركية) أنه لا توجد صلاة أو عبادة صحيحة الإسناد مخصوصة بهذه الليلة؛ ويُحيي المؤمنون هذه الليلة بالتوبة والدعاء وتلاوة القرآن والنوافل."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "لیلۃ الرغائب رجب کے مہینے کی پہلی جمعہ کی رات ہے اور تین مبارک مہینوں (رجب، شعبان، رمضان) کی ابتدا کی نوید دیتی ہے۔ دیانت (ترکی کا ادارہ برائے دینی امور) کے مطابق اس رات سے مخصوص کوئی مستند نماز یا عبادت ثابت نہیں؛ اہلِ ایمان یہ رات توبہ، دعا، تلاوتِ قرآن اور نفلی عبادت میں گزارتے ہیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam Ragaib adalah malam Jumat pertama bulan Rajab dan menandai dimulainya 'tiga bulan mulia' (Rajab, Sya'ban, Ramadan). Diyanet (Lembaga Urusan Agama Turki) menyatakan bahwa tidak ada salat atau ibadah khusus yang sahih diriwayatkan untuk malam ini; umat mukmin mengisinya dengan tobat, doa, tilawah Al-Qur'an, dan ibadah sunah."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "রাগায়েব রজনী রজব মাসের প্রথম শুক্রবারের রাত, যা তিন পবিত্র মাসের (রজব, শাবান, রমজান) সূচনার বার্তা দেয়। দিয়ানেত (তুরস্কের ধর্মীয় বিষয়ক অধিদপ্তর) জানায় যে এই রাতের জন্য নির্দিষ্ট কোনো সহীহ নামাজ বা ইবাদতের রূপ প্রমাণিত নেই; মুমিনরা এই রাত তওবা, দোয়া, কুরআন তিলাওয়াত ও নফল ইবাদতে অতিবাহিত করেন।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Regaib gecəsi Rəcəb ayının ilk cümə gecəsidir və üç ayların (Rəcəb, Şaban, Ramazan) başlanğıcının xəbərini verir. Diyanət (Türkiyənin Dini İşlər İdarəsi) bu geceyə məxsus səhih bir namaz və ya ibadət şəklinin olmadığını bildirir; möminlər bu gecəni tövbə, dua, Qur'an tilavəti və nafilə ibadətlə keçirirlər."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Nata e Regaibit është nata e parë e së premtes së muajit Rexheb dhe lajmëron fillimin e 'tre muajve të bekuar' (Rexhebi, Shabani, Ramazani). Diyaneti (Drejtoria e Çështjeve Fetare e Turqisë) thekson se nuk ka namaz apo formë adhurimi të vërtetuar posaçërisht për këtë natë; besimtarët e kalojnë atë me pendim (teube), lutje, lexim të Kuranit dhe adhurime vullnetare."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De Nacht van Regaib is de nacht voorafgaand aan de eerste vrijdag van de maand Radjab en markeert het begin van de ‘drie gezegende maanden’ (Radjab, Sha'baan en Ramadan). Diyanet (de Turkse Directie voor Religieuze Zaken) benadrukt dat er voor deze nacht geen authentiek overgeleverd, specifiek voorgeschreven gebed of specifieke vorm van aanbidding bestaat. Gelovigen brengen deze nacht door met berouw (tawba), smeekbeden, het reciteren van de Koran en vrijwillige aanbidding."
         }
       }
     },
@@ -65,6 +109,50 @@
         "tr": {
           "review": "belegt",
           "body": "Miraç Kandili, Recep ayının yirmi yedinci gecesidir. Hz. Peygamber'in Mescid-i Haram'dan Mescid-i Aksâ'ya götürüldüğü ve beş vakit namazın farz kılındığı gece olarak anılır. Bu gece nafile ibadet ve anma programlarıyla ihya edilir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die Nacht von Mirac ist die siebenundzwanzigste Nacht des Monats Radschab. Sie gilt als die Nacht, in der der Prophet von der Heiligen Moschee (Mescid-i Haram) zur Al-Aqsa-Moschee (Mescid-i Aksâ) geführt wurde und in der die fünf täglichen Pflichtgebete auferlegt wurden. Diese Nacht wird mit freiwilligen Andachten und Gedenkveranstaltungen belebt."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Night of Mi'raj is the twenty-seventh night of the month of Rajab. It is remembered as the night when the Prophet was taken from the Sacred Mosque (Masjid al-Haram) to the Farthest Mosque (Al-Aqsa Mosque), and as the night when the five daily prayers were made obligatory. This night is observed with voluntary acts of worship and commemorative programs."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La nuit du Mirâj est la vingt-septième nuit du mois de Rajab. Elle est rappelée comme la nuit où le Prophète fut conduit de la Mosquée sacrée (Masjid al-Haram) à la Mosquée al-Aqsa, et où les cinq prières quotidiennes furent rendues obligatoires. Cette nuit est marquée par des dévotions surérogatoires et des programmes commémoratifs."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Ночь Мирадж — двадцать седьмая ночь месяца Раджаб. Она памятна как ночь, когда Пророк был перенесён из Заповедной мечети (Масджид аль-Харам) в мечеть Аль-Акса, и когда пять ежедневных молитв были предписаны как обязательные. Эта ночь отмечается добровольным поклонением и памятными программами."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "ليلة المعراج هي الليلة السابعة والعشرون من شهر رجب. وتُذكر بأنها الليلة التي أُسري فيها بالنبي ﷺ من المسجد الحرام إلى المسجد الأقصى، وفُرضت فيها الصلوات الخمس. وتُحيا هذه الليلة بالنوافل وبرامج الذكرى."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "شبِ معراج رجب کے مہینے کی ستائیسویں رات ہے۔ یہ وہ رات ہے جس میں نبی کریم ﷺ کو مسجدِ حرام سے مسجدِ اقصیٰ لے جایا گیا اور پانچ وقت کی نماز فرض کی گئی۔ یہ رات نفلی عبادت اور یادگاری تقریبات کے ساتھ منائی جاتی ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam Mikraj adalah malam kedua puluh tujuh bulan Rajab. Malam ini diperingati sebagai malam Nabi diperjalankan dari Masjidil Haram ke Masjid al-Aqsa, dan malam diwajibkannya salat lima waktu. Malam ini dihidupkan dengan ibadah sunah dan program-program peringatan."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "মিরাজ রজনী রজব মাসের সাতাশতম রাত। এই রাতকে স্মরণ করা হয় সেই রাত হিসেবে, যখন নবী (সা.)-কে মসজিদুল হারাম থেকে মসজিদুল আকসায় নিয়ে যাওয়া হয়েছিল এবং পাঁচ ওয়াক্ত নামাজ ফরজ করা হয়েছিল। এই রাত নফল ইবাদত ও স্মরণসভার মাধ্যমে পালিত হয়।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Merac gecəsi Rəcəb ayının iyirmi yeddinci gecəsidir. Peyğəmbərin Məscidül-Həramdan Məscidül-Əqsaya aparıldığı və beş vaxt namazın fərz qılındığı gecə kimi anılır. Bu gecə nafilə ibadət və anım proqramları ilə ehya edilir."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Nata e Miraxhit është nata e njëzet e shtatë e muajit Rexheb. Kujtohet si nata kur i Dërguari u udhëtua nga Xhamia e Shenjtë (Mesxhidi Haram) te Xhamia Aksa dhe kur u bënë farz pesë namazet ditore. Kjo natë përjetohet me adhurime vullnetare dhe programe përkujtimore."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De Nacht van Mi'raj is de zevenentwintigste nacht van de maand Radjab. Zij wordt herdacht als de nacht waarin de Profeet van de Heilige Moskee (Masjid al-Haram) naar de Al-Aqsamoskee werd gevoerd en waarin de vijf dagelijkse gebeden verplicht werden gesteld. Deze nacht wordt doorgebracht met vrijwillige aanbidding en herdenkingsprogramma's."
         }
       }
     },
@@ -75,6 +163,50 @@
         "tr": {
           "review": "belegt",
           "body": "Berat Kandili, Şaban ayının on beşinci gecesidir; 'berat' kelimesi günahlardan kurtuluş anlamına gelir. Rivayetlere göre bu gece Allah'ın kullarının günahlarını bağışladığı bildirilir; müminler geceyi ibadetle, gündüzünü de oruçla değerlendirir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die Nacht von Berat ist die fünfzehnte Nacht des Monats Schaban; das Wort „Berat“ bedeutet Freispruch bzw. Erlösung von Sünden. Überlieferungen zufolge gewährt Allah in dieser Nacht Seinen Dienern Vergebung für ihre Sünden; Gläubige verbringen die Nacht mit Gottesdienst und den folgenden Tag mit Fasten."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Night of Bara'ah (Bera'at) is the fifteenth night of the month of Sha'ban. The word “bara'ah” means acquittal or deliverance from sin. According to narrations, on this night God forgives the sins of His servants. Believers spend the night in worship and the following day in fasting."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La nuit de Barâ'a (Berat) est la quinzième nuit du mois de Cha'ban ; le mot « barâ'a » signifie acquittement ou délivrance des péchés. Selon des récits, Dieu pardonne cette nuit-là les péchés de Ses serviteurs ; les croyants consacrent la nuit à l'adoration et le jour suivant au jeûne."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Ночь Бараат — пятнадцатая ночь месяца Шаабан; слово «бараат» означает оправдание, избавление от грехов. Согласно преданиям, в эту ночь Аллах прощает грехи Своим рабам; верующие проводят ночь в поклонении, а следующий день — в посте."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "ليلة البراءة هي الليلة الخامسة عشرة من شهر شعبان؛ وكلمة 'براءة' تعني النجاة من الذنوب. وتفيد الروايات أن الله يغفر في هذه الليلة ذنوب عباده؛ فيُحيي المؤمنون الليلة بالعبادة ويصومون اليوم التالي."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "شبِ برات شعبان کے مہینے کی پندرہویں رات ہے؛ لفظ 'برات' گناہوں سے نجات کے معنی میں ہے۔ روایات کے مطابق اس رات اللہ اپنے بندوں کے گناہ معاف فرماتا ہے؛ اہلِ ایمان یہ رات عبادت میں اور اگلا دن روزے میں گزارتے ہیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam Bara'ah (Nisfu Sya'ban) adalah malam kelima belas bulan Sya'ban; kata 'bara'ah' berarti pembebasan dari dosa. Menurut riwayat, pada malam ini Allah mengampuni dosa hamba-hamba-Nya; umat mukmin mengisi malam itu dengan ibadah dan hari berikutnya dengan puasa."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "বরাত রজনী শাবান মাসের পনেরোতম রাত; 'বরাত' শব্দের অর্থ গুনাহ থেকে মুক্তি। বর্ণনা অনুযায়ী, এই রাতে আল্লাহ তাঁর বান্দাদের গুনাহ মাফ করে দেন; মুমিনরা এই রাত ইবাদতে ও পরদিন রোজায় অতিবাহিত করেন।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Bəraət gecəsi Şaban ayının on beşinci gecəsidir; 'bəraət' sözü günahlardan qurtuluş mənasını daşıyır. Rəvayətlərə görə bu gecə Allah bəndələrinin günahlarını bağışlayır; möminlər gecəni ibadətlə, gündüzünü isə orucla keçirirlər."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Nata e Beratit është nata e pesëmbëdhjetë e muajit Shaban; fjala 'berat' do të thotë çlirim nga mëkatet. Sipas transmetimeve, në këtë natë Allahu ua fal robve të Tij mëkatet; besimtarët e kalojnë natën me adhurim dhe ditën pasuese me agjërim."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De Nacht van Bara'a (Berat) is de vijftiende nacht van de maand Sha'baan. Het woord ‘bara'a’ betekent bevrijding van zonden. Volgens overleveringen vergeeft God in deze nacht de zonden van Zijn dienaren. Gelovigen brengen de nacht door met aanbidding en vasten op de daaropvolgende dag."
         }
       }
     },
@@ -85,6 +217,50 @@
         "tr": {
           "review": "belegt",
           "body": "Kadir Gecesi, Kur'an-ı Kerim'in indirilmeye başlandığı gecedir ve Kur'an'da 'bin aydan hayırlı' olarak nitelenir. Çoğunlukla Ramazan'ın yirmi yedinci gecesi idrak edilir; kesin tarihi bildirilmemiş, son on gece içinde aranması tavsiye edilmiştir. Rivayete göre inanarak ve karşılığını Allah'tan umarak bu geceyi ibadetle geçirenin geçmiş günahları bağışlanır."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die Nacht der Bestimmung (Laylat al-Qadr) ist die Nacht, in der die Herabsendung des Heiligen Koran begann, und wird im Koran als „besser als tausend Monate“ bezeichnet. Nach verbreiteter Auffassung wird sie in der siebenundzwanzigsten Nacht des Ramadan begangen; ihr genaues Datum ist jedoch nicht überliefert, weshalb empfohlen wird, sie in den letzten zehn Nächten des Ramadan zu suchen. Überlieferungen zufolge werden dem, der diese Nacht im Glauben und in Erwartung des Lohns von Gott mit Gottesdienst verbringt, seine vergangenen Sünden vergeben."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Night of Power (Laylat al-Qadr) is the night on which the revelation of the Holy Qur'an began, and it is described in the Qur'an as “better than a thousand months.” It is mostly observed on the twenty-seventh night of Ramadan; its exact date has not been transmitted, and believers are advised to seek it during the last ten nights of Ramadan. According to a narration, whoever spends this night in worship with faith and in hope of reward from God will have his past sins forgiven."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La Nuit du Destin (Laylat al-Qadr) est la nuit où débuta la révélation du Saint Coran, et le Coran la décrit comme « meilleure que mille mois ». Elle est généralement observée la vingt-septième nuit du Ramadan ; sa date exacte n'est pas transmise, et il est recommandé de la chercher parmi les dix dernières nuits. Selon un hadith, quiconque passe cette nuit dans l'adoration, avec foi et dans l'espoir de la récompense divine, verra ses péchés passés pardonnés."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Ночь Могущества (Лейлят аль-Кадр) — ночь, в которую началось ниспослание Священного Корана; в Коране она названа «лучше тысячи месяцев». Чаще всего её отмечают в двадцать седьмую ночь Рамадана; точная дата не передана, и верующим рекомендуется искать её среди последних десяти ночей. Согласно преданию, тому, кто проведёт эту ночь в поклонении с верой и в надежде на награду от Аллаха, прощаются его прошлые грехи."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "ليلة القدر هي الليلة التي بدأ فيها إنزال القرآن الكريم، ووصفها القرآن بأنها 'خير من ألف شهر'. وتُحيا غالبًا في الليلة السابعة والعشرين من رمضان؛ ولم يرد تاريخها بدقة، ويُستحب التماسها في العشر الأواخر. وورد أن من قام هذه الليلة إيمانًا واحتسابًا غُفر له ما تقدم من ذنبه."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "شبِ قدر وہ رات ہے جس میں قرآنِ کریم کا نزول شروع ہوا اور قرآن میں اسے 'ہزار مہینوں سے بہتر' قرار دیا گیا ہے۔ عموماً رمضان کی ستائیسویں رات مانی جاتی ہے؛ اس کی صحیح تاریخ نہیں بتائی گئی، اسے آخری عشرے میں تلاش کرنے کی تلقین کی گئی ہے۔ روایت کے مطابق جو شخص ایمان اور ثواب کی نیت سے یہ رات عبادت میں گزارے، اس کے گزشتہ گناہ معاف کر دیے جاتے ہیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam Lailatul Qadar adalah malam dimulainya penurunan Al-Qur'an, dan dalam Al-Qur'an disebutkan 'lebih baik dari seribu bulan.' Umumnya diperingati pada malam kedua puluh tujuh Ramadan; tanggal pastinya tidak diriwayatkan, dan dianjurkan untuk mencarinya di sepuluh malam terakhir. Menurut riwayat, siapa yang menghidupkan malam ini dengan ibadah karena iman dan mengharap pahala dari Allah, akan diampuni dosa-dosanya yang telah lalu."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "লাইলাতুল কদর সেই রাত, যে রাতে পবিত্র কুরআনের অবতরণ শুরু হয়েছিল এবং কুরআনে একে 'হাজার মাসের চেয়ে উত্তম' বলা হয়েছে। সাধারণত রমজানের সাতাশতম রাতে পালিত হয়; এর সঠিক তারিখ জানানো হয়নি, শেষ দশ রাতের মধ্যে খোঁজার পরামর্শ দেওয়া হয়েছে। বর্ণনা অনুযায়ী, যে ব্যক্তি ঈমান ও সওয়াবের আশায় এই রাত ইবাদতে কাটায়, তার পূর্ববর্তী গুনাহ মাফ করে দেওয়া হয়।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Qədr gecəsi Qur'ani-Kərimin nazil olmağa başladığı gecədir və Qur'anda 'min aydan xeyirli' olaraq təsvir edilir. Əksər hallarda Ramazanın iyirmi yeddinci gecəsi qeyd edilir; dəqiq tarixi bildirilməyib, son on gecə içində axtarılması tövsiyə olunub. Rəvayətə görə inanaraq və mükafatını Allahdan umaraq bu gecəni ibadətlə keçirənin keçmiş günahları bağışlanır."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Nata e Kadrit është nata kur filloi zbritja e Kuranit Fisnik dhe në Kuran përshkruhet si 'më e mirë se një mijë muaj'. Zakonisht shënohet natën e njëzet e shtatë të Ramazanit; data e saktë nuk është transmetuar, dhe këshillohet të kërkohet në dhjetë netët e fundit. Sipas një transmetimi, kujt e kalon këtë natë me adhurim, me besim dhe duke shpresuar shpërblimin nga Allahu, i falen mëkatet e mëparshme."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De Nacht van Kadir (Laylat al-Qadr) is de nacht waarin de openbaring van de Heilige Koran begon en wordt in de Koran beschreven als ‘beter dan duizend maanden’. Deze nacht wordt meestal gevierd op de zevenentwintigste nacht van de Ramadan. De exacte datum is niet overgeleverd en gelovigen wordt aangeraden deze nacht te zoeken in de laatste tien nachten. Volgens een overlevering worden de eerdere zonden vergeven van degene die deze nacht uit geloof en in de hoop op beloning van God in aanbidding doorbrengt."
         }
       }
     },
@@ -95,6 +271,50 @@
         "tr": {
           "review": "belegt",
           "body": "Mevlid Kandili, Hz. Peygamber'in doğum yıl dönümü olan Rebîülevvel ayının on ikinci gecesidir. Bu gece Kur'an tilaveti, dua ve Peygamber'in hayatını anma programlarıyla ihya edilir; nafile ibadet için bir vesile kabul edilir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die Nacht von Mevlid ist die Nacht, die je nach Kalenderberechnung den elften oder zwölften Tag des Monats Rebîülevvel (Rabi al-Awwal) empfängt — der Geburtstag des Propheten. Diese Nacht wird mit Koranrezitation, Bittgebet und Programmen zum Gedenken an das Leben des Propheten belebt; sie gilt als Anlass für freiwillige Andacht."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Night of Mawlid is the night commemorating the birth of the Prophet. It falls on the night leading into the twelfth day of the month of Rabi' al-Awwal. This night is observed with Qur'an recitation, supplication, and programs commemorating the Prophet's life; it is regarded as an occasion for voluntary worship."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La nuit du Mawlid est la douzième nuit du mois de Rabî' al-Awwal, anniversaire de la naissance du Prophète. Cette nuit est marquée par la récitation du Coran, l'invocation et des programmes commémorant la vie du Prophète ; elle est considérée comme une occasion de dévotion surérogatoire."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Ночь Мавлид — двенадцатая ночь месяца Раби аль-авваль, годовщина рождения Пророка. Эта ночь отмечается чтением Корана, мольбой и программами, посвящёнными жизни Пророка; она считается поводом для добровольного поклонения."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "ليلة المولد هي الليلة الثانية عشرة من شهر ربيع الأول، ذكرى مولد النبي ﷺ. وتُحيا هذه الليلة بتلاوة القرآن والدعاء وبرامج إحياء ذكرى سيرة النبي؛ وتُعد مناسبة للنوافل."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "شبِ میلاد ربیع الاول کی بارہویں رات ہے، جو نبی کریم ﷺ کی ولادت کی سالگرہ ہے۔ یہ رات تلاوتِ قرآن، دعا اور سیرتِ نبوی کی یاد میں تقریبات کے ساتھ منائی جاتی ہے؛ اسے نفلی عبادت کا موقع سمجھا جاتا ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam Maulid adalah malam kedua belas bulan Rabiul Awal, peringatan hari lahir Nabi. Malam ini dihidupkan dengan tilawah Al-Qur'an, doa, dan program-program mengenang kehidupan Nabi; dianggap sebagai kesempatan untuk ibadah sunah."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "মিলাদ রজনী রবিউল আউয়াল মাসের দ্বাদশ রাত, যা নবী (সা.)-এর জন্মবার্ষিকী। এই রাত কুরআন তিলাওয়াত, দোয়া এবং নবীর জীবন স্মরণের অনুষ্ঠানের মাধ্যমে পালিত হয়; এটি নফল ইবাদতের একটি উপলক্ষ হিসেবে গণ্য করা হয়।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Mövlud gecəsi Rəbiüləvvəl ayının on ikinci gecəsidir, Peyğəmbərin doğum ildönümüdür. Bu gecə Qur'an tilavəti, dua və Peyğəmbərin həyatını anma proqramları ilə ehya edilir; nafilə ibadət üçün vəsilə sayılır."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Nata e Mevludit është nata e dymbëdhjetë e muajit Rabiul-evel, përvjetori i lindjes së Profetit. Kjo natë përjetohet me lexim të Kuranit, lutje dhe programe përkujtimi për jetën e Profetit; konsiderohet një rast për adhurime vullnetare."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De Nacht van Mawlid is de nacht ter herdenking van de geboorte van de Profeet. Zij valt op de nacht voorafgaand aan de twaalfde dag van de maand Rabi' al-Awwal. Deze nacht wordt doorgebracht met het reciteren van de Koran, smeekbeden en programma's ter herdenking van het leven van de Profeet. Zij wordt beschouwd als een gelegenheid voor vrijwillige aanbidding."
         }
       }
     },
@@ -105,6 +325,50 @@
         "tr": {
           "review": "belegt",
           "body": "Aşure günü, kameri aylardan Muharrem'in onuncu günüdür. Hz. Peygamber bu günde oruç tutmayı teşvik etmiş, 'Aşure günü orucunun bir önceki yılın günahlarına kefaret olmasını Allah'tan umarım' buyurmuştur. Aynı ay, Hz. Hüseyin'in Kerbela'da şehit edilmesi sebebiyle Müslümanların ortak hafızasında büyük bir acıyı da taşır. Aşure aşı ise paylaşmanın ve dayanışmanın bir ifadesi olarak pişirilir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Der Aschura-Tag ist der zehnte Tag des Mondmonats Muharram. Der Prophet ermutigte dazu, an diesem Tag zu fasten, und sagte: „Ich hoffe von Gott, dass das Fasten am Tag von Aschura die Sünden des vergangenen Jahres sühnt.“ Derselbe Monat trägt zugleich, wegen der Ermordung von Hz. Hüseyin in Kerbela, einen großen Schmerz im gemeinsamen Gedächtnis der Muslime. Die Aschura-Speise (Aşure) wiederum wird als Ausdruck des Teilens und der Solidarität zubereitet."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Day of Ashura is the tenth day of the lunar month of Muharram. The Prophet encouraged fasting on this day, saying, “I hope from God that fasting on the Day of Ashura will atone for the sins of the previous year.” The same month also carries great grief in the collective memory of Muslims because of the martyrdom of Husayn ibn Ali at Karbala. The Ashura dish (aşure), for its part, is prepared as an expression of sharing and solidarity."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "Le jour de l'Achoura est le dixième jour du mois lunaire de Muharram. Le Prophète encourageait le jeûne ce jour-là, disant : « J'espère de Dieu que le jeûne du jour de l'Achoura efface les péchés de l'année précédente. » Ce même mois porte aussi, dans la mémoire collective des musulmans, une grande douleur en raison du martyre de Hussein à Karbala. Le dessert de l'Achoura (aşure), quant à lui, est préparé en signe de partage et de solidarité."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "День Ашура — десятый день лунного месяца Мухаррам. Пророк побуждал поститься в этот день, говоря: «Я надеюсь, что Аллах простит грехи прошедшего года за пост в день Ашура». Этот же месяц несёт в коллективной памяти мусульман и большую скорбь — из-за мученической гибели Хусейна в Кербеле. Блюдо ашуре, в свою очередь, готовят как выражение единства и взаимопомощи."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "يوم عاشوراء هو اليوم العاشر من شهر محرم القمري. وقد رغّب النبي ﷺ في صيام هذا اليوم، وقال: 'أحتسب على الله أن يكفّر السنة التي قبله' (يقصد صيام يوم عاشوراء). ويحمل هذا الشهر أيضًا في الذاكرة الجماعية للمسلمين ألمًا كبيرًا لاستشهاد الحسين في كربلاء. أما حلوى عاشوراء (آشوره) فتُطهى تعبيرًا عن المشاركة والتكافل."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "یومِ عاشورا محرم کے چاند مہینے کی دسویں تاریخ ہے۔ نبی کریم ﷺ نے اس دن روزہ رکھنے کی ترغیب دی اور فرمایا کہ مجھے امید ہے کہ عاشورا کے روزے سے گزشتہ سال کے گناہ معاف ہو جائیں گے۔ اسی مہینے میں کربلا میں امام حسینؓ کی شہادت کی وجہ سے یہ مسلمانوں کی اجتماعی یاد میں ایک بڑا درد بھی رکھتا ہے۔ عاشورے کی کھیر (آشوره) باہمی بانٹ اور یکجہتی کے اظہار کے طور پر پکائی جاتی ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Hari Asyura adalah hari kesepuluh bulan qamariyah Muharram. Nabi menganjurkan puasa pada hari ini, bersabda, 'Aku berharap kepada Allah agar puasa hari Asyura menghapus dosa setahun yang lalu.' Bulan yang sama juga menyimpan duka besar dalam ingatan kolektif umat Islam karena syahidnya Sayyidina Husein di Karbala. Adapun bubur Asyura dimasak sebagai ungkapan berbagi dan solidaritas."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "আশুরার দিন চান্দ্র মাস মুহাররমের দশম দিন। নবী (সা.) এই দিনে রোজা রাখতে উৎসাহিত করেছিলেন এবং বলেছিলেন, 'আমি আল্লাহর কাছে আশা করি যে আশুরার রোজা বিগত বছরের গুনাহের কাফফারা হবে।' একই মাসে কারবালায় হযরত হুসাইনের শাহাদাতের কারণে মুসলিমদের সম্মিলিত স্মৃতিতে এটি এক গভীর বেদনাও বহন করে। আশুরার হালুয়া (আশুরে) ভাগাভাগি ও সংহতির প্রকাশ হিসেবে রান্না করা হয়।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Aşura günü qəməri aylardan Məhərrəmin onuncu günüdür. Peyğəmbər bu gündə oruc tutmağı təşviq etmiş və 'Aşura günü orucunun keçən ilin günahlarına kəffarə olmasını Allahdan umuram' buyurmuşdur. Eyni ay, Hüseynin Kərbəlada şəhid edilməsi səbəbilə müsəlmanların ortaq yaddaşında böyük bir acı da daşıyır. Aşura aşı isə paylaşmanın və həmrəyliyin ifadəsi olaraq bişirilir."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Dita e Ashures është dita e dhjetë e muajit hënor Muharrem. I Dërguari inkurajoi agjërimin në këtë ditë, duke thënë: 'Shpresoj tek Allahu që agjërimi i ditës së Ashures të shlyejë mëkatet e vitit të kaluar.' I njëjti muaj mban gjithashtu një dhimbje të madhe në kujtesën e përbashkët të muslimanëve për shkak të martirizimit të Hz. Hysenit në Kerbela. Ëmbëlsira e Ashures përgatitet si shprehje e ndarjes dhe solidaritetit."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De dag van Asjoera is de tiende dag van de islamitische maanmaand Moeharram. De Profeet moedigde aan om op deze dag te vasten en zei: ‘Ik hoop van God dat het vasten op de dag van Asjoera de zonden van het voorgaande jaar uitwist.’ Deze maand draagt in het collectieve geheugen van moslims ook een groot verdriet vanwege de marteldood van Hoessein in Karbala. Het gerecht aşure wordt bereid als uiting van delen en saamhorigheid."
         }
       }
     },
@@ -115,6 +379,50 @@
         "tr": {
           "review": "belegt",
           "body": "Hicrî yılbaşı, Muharrem ayının birinci günüdür. 'Muharrem' saygıya değer, haram kılınmış anlamına gelir ve dört haram aydan biridir. Takvimin başlangıcı olarak Hz. Peygamber'in Mekke'den Medine'ye hicreti esas alınmış, bu uygulama Hz. Ömer döneminde kabul edilmiştir."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Der Hijri-Neujahrstag ist der erste Tag des Monats Muharram. „Muharram“ bedeutet ehrwürdig bzw. für unverletzlich erklärt und ist einer der vier heiligen Monate. Als Ausgangspunkt des Kalenders wurde die Auswanderung (Hidschra) des Propheten von Mekka nach Medina zugrunde gelegt; diese Praxis wurde in der Zeit von Hz. Umar eingeführt."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Hijri New Year is the first day of the month of Muharram. “Muharram” means honored and sacred, and it is one of the four sacred months. The Prophet's emigration (Hijra) from Mecca to Medina was taken as the starting point of the calendar; this practice was adopted during the time of Caliph Umar."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "Le Nouvel An hégirien est le premier jour du mois de Muharram. « Muharram » signifie vénérable ou sacré (interdit), et c'est l'un des quatre mois sacrés. L'émigration (Hégire) du Prophète de La Mecque à Médine a été retenue comme point de départ du calendrier ; cette pratique fut adoptée sous le califat de Hz. Omar."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Хиджри — новый год начинается в первый день месяца Мухаррам. Слово «Мухаррам» означает почитаемый, запретный (священный), и это один из четырёх священных месяцев. Началом летоисчисления стало переселение (Хиджра) Пророка из Мекки в Медину; эта практика была введена во времена Умара."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "رأس السنة الهجرية هو اليوم الأول من شهر محرم. و'محرم' يعني المُعظَّم أو المحرَّم، وهو أحد الأشهر الحرم الأربعة. واتُّخذت هجرة النبي ﷺ من مكة إلى المدينة بداية للتقويم، وقد اعتُمد ذلك في عهد عمر بن الخطاب رضي الله عنه."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "ہجری نیا سال محرم کے مہینے کے پہلے دن سے شروع ہوتا ہے۔ 'محرم' کا مطلب ہے قابلِ احترام یا حرمت والا، اور یہ چار حرمت والے مہینوں میں سے ایک ہے۔ نبی کریم ﷺ کی مکہ سے مدینہ ہجرت کو کیلنڈر کی ابتدا قرار دیا گیا، اور یہ طریقہ حضرت عمرؓ کے دور میں اپنایا گیا۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Tahun Baru Hijriah adalah hari pertama bulan Muharram. 'Muharram' berarti yang dimuliakan atau yang diharamkan (suci), dan merupakan salah satu dari empat bulan suci. Hijrah Nabi dari Mekah ke Madinah dijadikan sebagai titik awal penanggalan; praktik ini ditetapkan pada masa Khalifah Umar."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "হিজরি নববর্ষ মুহাররম মাসের প্রথম দিন। 'মুহাররম' অর্থ সম্মানিত বা নিষিদ্ধ (পবিত্র), এবং এটি চারটি পবিত্র মাসের একটি। নবী (সা.)-এর মক্কা থেকে মদিনায় হিজরতকে ক্যালেন্ডারের সূচনা হিসেবে ধরা হয়েছে; এই প্রথা হযরত ওমর (রা.)-এর সময়ে গৃহীত হয়েছিল।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Hicri yeni il Məhərrəm ayının birinci günüdür. 'Məhərrəm' hörmətə layiq, haram qılınmış mənasını daşıyır və dörd haram aydan biridir. Təqvimin başlanğıcı olaraq Peyğəmbərin Məkkədən Mədinəyə hicrəti əsas götürülmüş, bu tətbiq Ömərin dövründə qəbul edilmişdir."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Viti i ri hixhri është dita e parë e muajit Muharrem. 'Muharrem' do të thotë i nderuar ose i shenjtë (i ndaluar), dhe është një nga katër muajt e shenjtë. Si fillim i kalendarit u mor hixhreti (shpërngulja) i Profetit nga Meka në Medinë; ky praktikim u pranua në kohën e Hz. Omerit."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "Het islamitische nieuwjaar (Hijri) is de eerste dag van de maand Moeharram. ‘Moeharram’ betekent geëerd en geheiligd (verboden), en is een van de vier heilige maanden. De emigratie (Hijra) van de Profeet van Mekka naar Medina werd als beginpunt van de kalender genomen; deze praktijk werd ingevoerd tijdens het bewind van kalief Omar."
         }
       }
     },
@@ -125,6 +433,50 @@
         "tr": {
           "review": "belegt",
           "body": "Üç Aylar, hicrî takvimin Recep, Şaban ve Ramazan aylarıdır ve 1 Recep'te başlar. Hz. Peygamber Recep ayı girince 'Allah'ım! Recep ve Şaban'ı bize mübarek kıl, bizi Ramazan'a ulaştır' diye dua etmiştir. Bu aylarda Ramazan orucu farz, Recep ve Şaban'da tutulan oruç ise nafiledir; bu iki ayı baştan sona oruçlu geçirmenin dinî bir dayanağı yoktur."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Die „drei gesegneten Monate“ sind die Monate Radschab, Schaban und Ramadan des islamischen Mondkalenders und beginnen mit dem 1. Radschab. Als der Monat Radschab begann, betete der Prophet: „O Gott, segne uns in Radschab und Schaban und lass uns Ramadan erreichen.“ In diesen Monaten ist nur das Fasten im Ramadan Pflicht; das Fasten in Radschab und Schaban ist freiwillig. Für ein durchgängiges Fasten dieser beiden Monate von Anfang bis Ende gibt es keine religiöse Grundlage."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The “three blessed months” are Rajab, Sha'ban, and Ramadan in the Hijri calendar, beginning on the 1st of Rajab. When the month of Rajab began, the Prophet would pray, “O God, bless us in Rajab and Sha'ban and let us reach Ramadan.” Among these months, only fasting in Ramadan is obligatory; fasting in Rajab and Sha'ban is voluntary. There is no religious basis for fasting continuously throughout these two months from beginning to end."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "Les « trois mois bénis » sont les mois de Rajab, Cha'ban et Ramadan du calendrier hégirien, débutant le 1er Rajab. À l'entrée du mois de Rajab, le Prophète priait ainsi : « Ô Dieu, bénis-nous en Rajab et Cha'ban, et fais-nous parvenir au Ramadan. » Parmi ces mois, seul le jeûne du Ramadan est obligatoire ; le jeûne pendant Rajab et Cha'ban est surérogatoire. Jeûner intégralement ces deux mois n'a aucun fondement religieux."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "«Три благословенных месяца» — это месяцы Раджаб, Шаабан и Рамадан по хиджре, начинающиеся 1 Раджаба. С наступлением месяца Раджаб Пророк молился: «О Аллах, благослови нам Раджаб и Шаабан и дай нам дожить до Рамадана». Из этих месяцев обязателен только пост в Рамадан; пост в Раджабе и Шаабане является добровольным. Для поста в течение всех этих двух месяцев целиком нет религиозного основания."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "الأشهر الثلاثة المباركة هي رجب وشعبان ورمضان من التقويم الهجري، وتبدأ في أول رجب. وكان النبي ﷺ إذا دخل رجب يدعو: 'اللهم بارك لنا في رجب وشعبان وبلغنا رمضان'. وصيام رمضان وحده فرض من بين هذه الأشهر؛ أما الصيام في رجب وشعبان فتطوع. ولا أصل شرعيًا لصيام هذين الشهرين كاملين من أولهما إلى آخرهما."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "تین مبارک مہینے ہجری کیلنڈر کے رجب، شعبان اور رمضان کے مہینے ہیں، جو یکم رجب سے شروع ہوتے ہیں۔ نبی کریم ﷺ رجب کا مہینہ آتے ہی یہ دعا فرماتے: 'اے اللہ! ہمارے لیے رجب اور شعبان میں برکت عطا فرما اور ہمیں رمضان تک پہنچا دے۔' ان مہینوں میں صرف رمضان کا روزہ فرض ہے؛ رجب اور شعبان کے روزے نفل ہیں۔ ان دونوں مہینوں کو شروع سے آخر تک مکمل روزے سے گزارنے کی کوئی دینی بنیاد نہیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "'Tiga bulan mulia' adalah bulan Rajab, Sya'ban, dan Ramadan dalam kalender Hijriah, dimulai pada 1 Rajab. Ketika memasuki bulan Rajab, Nabi berdoa, 'Ya Allah, berkahilah kami di bulan Rajab dan Sya'ban, dan sampaikanlah kami ke bulan Ramadan.' Di antara bulan-bulan ini, hanya puasa Ramadan yang wajib; puasa di Rajab dan Sya'ban bersifat sunah. Tidak ada dasar agama untuk berpuasa penuh sepanjang kedua bulan ini dari awal hingga akhir."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "'তিন পবিত্র মাস' হলো হিজরি ক্যালেন্ডারের রজব, শাবান ও রমজান মাস, যা ১ রজব থেকে শুরু হয়। রজব মাস শুরু হলে নবী (সা.) দোয়া করতেন, 'হে আল্লাহ! আমাদের জন্য রজব ও শাবানকে বরকতময় করুন এবং আমাদের রমজান পর্যন্ত পৌঁছে দিন।' এই মাসগুলোর মধ্যে শুধু রমজানের রোজা ফরজ; রজব ও শাবানের রোজা নফল। এই দুই মাস শুরু থেকে শেষ পর্যন্ত পুরোপুরি রোজা রাখার কোনো ধর্মীয় ভিত্তি নেই।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Üç aylar hicri təqvimin Rəcəb, Şaban və Ramazan aylarıdır və 1 Rəcəbdə başlayır. Peyğəmbər Rəcəb ayı girəndə 'Allahım! Rəcəb və Şabanı bizə mübarək et, bizi Ramazana çatdır' deyə dua edərdi. Bu aylardan yalnız Ramazan orucu fərzdir; Rəcəb və Şabanda tutulan oruc isə nafilədir. Bu iki ayı əvvəldən axıra oruclu keçirməyin dini əsası yoxdur."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "'Tre muajt e bekuar' janë muajt Rexheb, Shaban dhe Ramazan të kalendarit hixhri, duke filluar më 1 Rexheb. Sipas transmetimit, kur hynte muaji Rexheb, i Dërguari lutej që Allahu t'i bekonte besimtarët në Rexheb e Shaban dhe t'i çonte deri në Ramazan. Nga këta muaj, vetëm agjërimi i Ramazanit është farz; agjërimi në Rexheb dhe Shaban është vullnetar. Nuk ka bazë fetare për agjërimin e plotë të këtyre dy muajve nga fillimi deri në fund."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De ‘drie gezegende maanden’ zijn Radjab, Sha'baan en Ramadan van de islamitische kalender, beginnend op 1 Radjab. Toen de maand Radjab begon, bad de Profeet: ‘O God, zegen ons in Radjab en Sha'baan en laat ons de Ramadan bereiken.’ Van deze maanden is alleen het vasten in de Ramadan verplicht; het vasten in Radjab en Sha'baan is vrijwillig. Er is geen religieuze grondslag om deze twee maanden van begin tot eind volledig te vasten."
         }
       }
     },
@@ -135,6 +487,50 @@
         "tr": {
           "review": "belegt",
           "body": "Arefe günü, Zilhicce ayının dokuzuncu, Kurban Bayramı'ndan bir önceki gündür; hac ibadetinde Arafat'ta vakfe bu gün yapılır. Hz. Peygamber, 'Arefe günü tutulan orucun önceki ve sonraki yılın günahlarına kefaret olmasını Allah'tan ümit ediyorum' buyurmuştur. Ancak hacda olanların, ibadetlerini aksatmamak için o gün oruç tutmamaları daha uygundur."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Der Arafa-Tag ist der neunte Tag des Monats Zilhicce (Dhu al-Hijjah) und der Tag vor dem Opferfest. An diesem Tag findet im Rahmen der Haddsch das Verweilen (Wuquf) auf Arafat statt. Der Prophet sagte: „Ich hoffe von Gott, dass das Fasten am Tag von Arafa die Sünden des vergangenen und des kommenden Jahres sühnt.“ Für Pilger während der Haddsch ist es jedoch angemessener, an diesem Tag nicht zu fasten, damit ihre gottesdienstlichen Handlungen nicht beeinträchtigt werden."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Day of Arafah is the ninth day of the month of Dhu al-Hijjah and the day before the Feast of Sacrifice. It is the day on which the standing (wuquf) at Arafat takes place during Hajj. The Prophet said, “I hope from God that fasting on the Day of Arafah will atone for the sins of the previous year and the coming year.” However, for those performing Hajj, it is more appropriate not to fast on this day so that their rites are not adversely affected."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "Le jour d'Arafat est le neuvième jour du mois de Dhou al-Hijja, la veille de la fête du Sacrifice ; c'est le jour où se déroule la station (wuquf) à Arafat pendant le hajj. Le Prophète a dit : « J'espère de Dieu que le jeûne du jour d'Arafat efface les péchés de l'année précédente et de l'année suivante. » Il est cependant préférable que les pèlerins ne jeûnent pas ce jour-là, afin de ne pas nuire à leurs rites."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "День Арафа — девятый день месяца Зуль-хиджа, день перед праздником Жертвоприношения; именно в этот день во время хаджа совершается стояние (вукуф) на Арафате. Пророк сказал: «Я надеюсь, что Аллах простит грехи прошедшего и будущего года за пост в день Арафа». Однако тем, кто совершает хадж, предпочтительнее не поститься в этот день, чтобы не нарушать свои обряды."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "يوم عرفة هو اليوم التاسع من ذي الحجة، اليوم السابق لعيد الأضحى؛ وفيه يكون الوقوف بعرفة في الحج. وقال النبي ﷺ: 'أحتسب على الله أن يكفّر السنة التي قبله والسنة التي بعده' (يعني صيام يوم عرفة). أما الحجاج فالأولى لهم ألا يصوموا ذلك اليوم حتى لا يُخلّ ذلك بمناسكهم."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "یومِ عرفہ ذوالحجہ کے مہینے کی نویں تاریخ ہے، عید الاضحی سے ایک دن پہلے؛ حج میں عرفات کا وقوف اسی دن کیا جاتا ہے۔ نبی کریم ﷺ نے فرمایا: 'مجھے امید ہے کہ عرفہ کے دن کا روزہ گزشتہ اور آئندہ سال کے گناہوں کا کفارہ بن جائے گا۔' تاہم حج کرنے والوں کے لیے بہتر یہ ہے کہ وہ اپنی عبادات میں خلل سے بچنے کے لیے اس دن روزہ نہ رکھیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Hari Arafah adalah hari kesembilan bulan Dzulhijjah, sehari sebelum Idul Adha; pada hari inilah wukuf di Arafah dilaksanakan dalam ibadah haji. Nabi bersabda, 'Aku berharap kepada Allah agar puasa hari Arafah menghapus dosa tahun yang lalu dan tahun yang akan datang.' Namun bagi yang sedang berhaji, lebih baik tidak berpuasa pada hari itu agar tidak mengganggu ibadah mereka."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "আরাফার দিন জিলহজ মাসের নবম দিন, ঈদুল আজহার একদিন আগে; হজের সময় আরাফাতে অবস্থান (ওকুফ) এই দিনেই করা হয়। নবী (সা.) বলেছেন, 'আমি আল্লাহর কাছে আশা করি যে আরাফার দিনের রোজা পূর্ববর্তী ও পরবর্তী বছরের গুনাহের কাফফারা হবে।' তবে হজ পালনকারীদের জন্য উপযুক্ত হলো, তাদের ইবাদতে ব্যাঘাত এড়াতে সেদিন রোজা না রাখা।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Ərəfə günü Zilhiccə ayının doqquzuncu, Qurban bayramından bir gün əvvəlki günüdür; həcc ibadətində Ərəfatda vüquf bu gün edilir. Peyğəmbər 'Ərəfə günü tutulan orucun keçən və gələn ilin günahlarına kəffarə olmasını Allahdan umuram' buyurmuşdur. Ancaq həccdə olanların, ibadətlərinə xələl gətirməmək üçün o gün oruc tutmamaları daha münasibdir."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Dita e Arafatit është dita e nëntë e muajit Dhulhixhxhe, dita para Bajramit të Kurbanit; qëndrimi (vukufi) në Arafat gjatë haxhit bëhet në këtë ditë. I Dërguari ka thënë se shpreson tek Allahu që agjërimi i ditës së Arafatit të shlyejë mëkatet e vitit të kaluar dhe të vitit të ardhshëm. Megjithatë, për ata që janë në haxh është më e përshtatshme të mos agjërojnë atë ditë, në mënyrë që të mos cenojnë adhurimet e tyre."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De dag van Arafat is de negende dag van de maand Dhoel-Hidjdja en de dag vóór het Offerfeest. Op deze dag vindt tijdens de hadj het verblijf (woekoef) op Arafat plaats. De Profeet zei: ‘Ik hoop van God dat het vasten op de dag van Arafat de zonden van het voorgaande en het volgende jaar uitwist.’ Voor wie de hadj verricht, is het echter gepaster om die dag niet te vasten, zodat hun rituele handelingen niet worden belemmerd."
         }
       }
     },
@@ -145,6 +541,50 @@
         "tr": {
           "review": "belegt",
           "body": "Ramazan, hicrî ayların dokuzuncusu ve üç ayların sonuncusudur. Kur'an-ı Kerim bu ayda indirilmiş, oruç da bu ayda farz kılınmıştır. Ramazan orucu ergenlik çağına ulaşmış ve aklı yerinde her Müslümana farzdır; Ramazan günahlardan arınma, nefsi terbiye etme ve sosyal dayanışma ayı olarak anılır."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Ramadan ist der neunte Monat des Hijri-Kalenders und der letzte der drei gesegneten Monate. In diesem Monat wurde der Heilige Koran herabgesandt, und in ihm wurde auch das Fasten zur Pflicht gemacht. Das Fasten im Ramadan ist für jeden volljährigen und geistig gesunden Muslim Pflicht; Ramadan gilt als Monat der Reinigung von Sünden, der Selbstdisziplin und der sozialen Solidarität."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "Ramadan is the ninth month of the Hijri calendar and the last of the three blessed months. The Holy Qur'an was revealed in this month, and fasting was also made obligatory in it. Fasting in Ramadan is obligatory for every Muslim who has reached puberty and is of sound mind. Ramadan is regarded as a month of purification from sin, self-discipline, and social solidarity."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "Le Ramadan est le neuvième mois du calendrier hégirien et le dernier des trois mois bénis. Le Saint Coran fut révélé durant ce mois, et le jeûne y fut également rendu obligatoire. Le jeûne du Ramadan est obligatoire pour tout musulman pubère et sain d'esprit ; le Ramadan est considéré comme le mois de la purification des péchés, de la maîtrise de soi et de la solidarité sociale."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Рамадан — девятый месяц хиджры и последний из трёх благословенных месяцев. В этом месяце был ниспослан Священный Коран, и в нём же пост был предписан как обязательный. Пост в Рамадан обязателен для каждого совершеннолетнего и психически здорового мусульманина; Рамадан считается месяцем очищения от грехов, воспитания души и социальной солидарности."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "رمضان هو الشهر التاسع من الأشهر الهجرية وآخر الأشهر الثلاثة المباركة. أُنزل القرآن الكريم في هذا الشهر، وفُرض فيه الصيام أيضًا. وصيام رمضان فرض على كل مسلم بالغ عاقل؛ ويُذكر رمضان كشهر للتطهر من الذنوب وتهذيب النفس والتكافل الاجتماعي."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "رمضان ہجری مہینوں میں نواں اور تین مبارک مہینوں میں آخری مہینہ ہے۔ اسی مہینے میں قرآنِ کریم نازل ہوا اور اسی میں روزہ فرض کیا گیا۔ رمضان کا روزہ ہر بالغ اور عقل مند مسلمان پر فرض ہے؛ رمضان کو گناہوں سے پاکیزگی، نفس کی تربیت اور معاشرتی یکجہتی کا مہینہ کہا جاتا ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Ramadan adalah bulan kesembilan dalam kalender Hijriah dan yang terakhir dari tiga bulan mulia. Al-Qur'an diturunkan pada bulan ini, dan puasa juga diwajibkan pada bulan ini. Puasa Ramadan wajib bagi setiap muslim yang telah balig dan berakal sehat; Ramadan disebut sebagai bulan penyucian dari dosa, pendidikan jiwa, dan solidaritas sosial."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "রমজান হিজরি মাসসমূহের নবম মাস এবং তিন পবিত্র মাসের শেষ মাস। এই মাসে পবিত্র কুরআন অবতীর্ণ হয়েছে এবং এই মাসেই রোজা ফরজ করা হয়েছে। প্রাপ্তবয়স্ক ও সুস্থ বুদ্ধিসম্পন্ন প্রত্যেক মুসলিমের জন্য রমজানের রোজা ফরজ; রমজানকে গুনাহ থেকে পবিত্রতা অর্জন, আত্মশুদ্ধি ও সামাজিক সংহতির মাস বলা হয়।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Ramazan hicri ayların doqquzuncusu və üç ayların sonuncusudur. Qur'ani-Kərim bu ayda nazil olmuş, oruc da bu ayda fərz qılınmışdır. Ramazan orucu yetkinlik yaşına çatmış və ağlı başında olan hər müsəlmana fərzdir; Ramazan günahlardan təmizlənmə, nəfsi tərbiyə etmə və ictimai həmrəylik ayı kimi anılır."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Ramazani është muaji i nëntë hënor dhe i fundit i tre muajve të bekuar. Në këtë muaj zbriti Kurani Fisnik, dhe në të u bë farz edhe agjërimi. Agjërimi i Ramazanit është farz për çdo musliman të pjekur dhe me mendje të shëndoshë; Ramazani konsiderohet muaji i pastrimit nga mëkatet, edukimit të vetvetes dhe solidaritetit shoqëror."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "Ramadan is de negende maand van de islamitische kalender en de laatste van de drie gezegende maanden. In deze maand werd de Heilige Koran geopenbaard en werd het vasten eveneens verplicht gesteld. Het vasten in de Ramadan is verplicht voor iedere moslim die de volwassenheid heeft bereikt en bij zijn volle verstand is. Ramadan wordt beschouwd als een maand van zuivering van zonden, zelfdiscipline en sociale solidariteit."
         }
       }
     },
@@ -155,6 +595,50 @@
         "tr": {
           "review": "belegt",
           "body": "Ramazan Bayramı arifesi, Ramazan ayının son günüdür ve o gün hâlâ oruç tutulur. Ertesi gün, yani Şevval'in birinci günü, bir ay boyunca Allah için tutulan orucun ardından gelen 'genel iftar ziyafeti' hükmündeki Ramazan Bayramı'nın başlangıcıdır."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Der Vorabend des Ramadanfestes ist der letzte Tag des Monats Ramadan, an dem noch gefastet wird. Der darauffolgende Tag, der erste Tag des Monats Schawwal, ist der Beginn des Ramadanfestes. Es ist das Fest des Fastenbrechens nach einem Monat des Fastens um Gottes willen."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The eve of the Ramadan Feast (Eid al-Fitr) is the last day of the month of Ramadan, on which fasting is still observed. The following day, the first day of Shawwal, marks the beginning of the Ramadan Feast, the Feast of Breaking the Fast after a month of fasting for God."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La veille de la fête du Ramadan (l'Aïd al-Fitr) est le dernier jour du mois de Ramadan, où l'on jeûne encore. Le lendemain, premier jour de Shawwal, marque le début de la fête du Ramadan, considérée comme le « grand festin de la rupture du jeûne » qui suit un mois de jeûne pour Dieu."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Канун праздника Рамадан (Ид аль-Фитр) — последний день месяца Рамадан, в который ещё соблюдается пост. Следующий день, первый день месяца Шавваль, — начало праздника Рамадан, который считается «всеобщим торжеством разговения» после месяца поста ради Аллаха."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "عشية عيد الفطر هي آخر يوم من شهر رمضان، ولا يزال الصيام قائمًا فيه. أما اليوم التالي، وهو أول شوال، فهو بداية عيد الفطر الذي يُعد بمثابة 'وليمة الإفطار العامة' بعد شهر من الصيام لله."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "عید الفطر کی شبِ عرفہ رمضان کے مہینے کا آخری دن ہے، جس میں اب بھی روزہ رکھا جاتا ہے۔ اگلے دن، یعنی شوال کی پہلی تاریخ کو، ایک مہینے تک اللہ کے لیے رکھے گئے روزوں کے بعد آنے والی 'عمومی افطار ضیافت' کی حیثیت رکھنے والی عید الفطر کا آغاز ہوتا ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Malam menjelang Idul Fitri adalah hari terakhir bulan Ramadan, yang masih diisi dengan puasa. Keesokan harinya, yaitu tanggal 1 Syawal, adalah awal Idul Fitri yang berstatus sebagai 'perjamuan berbuka bersama' setelah sebulan penuh berpuasa karena Allah."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "ঈদুল ফিতরের প্রাক্কাল রমজান মাসের শেষ দিন, যেদিন এখনো রোজা রাখা হয়। পরের দিন, অর্থাৎ শাওয়াল মাসের প্রথম দিন, এক মাস আল্লাহর জন্য রোজা রাখার পর আসা 'সাধারণ ইফতার ভোজ' মর্যাদাসম্পন্ন ঈদুল ফিতরের সূচনা।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Ramazan bayramı ərəfəsi Ramazan ayının son günüdür və o gün hələ də oruc tutulur. Növbəti gün, yəni Şəvvalın birinci günü, bir ay boyu Allah üçün tutulan orucdan sonra gələn 'ümumi iftar ziyafəti' hökmündəki Ramazan bayramının başlanğıcıdır."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Prag-Fitri Bajrami është dita e fundit e muajit Ramazan, ditë në të cilën ende agjërohet. Dita pasuese, pra dita e parë e muajit Sheval, është fillimi i Fitri Bajramit, që konsiderohet si 'gostia e përgjithshme e iftarit' pas një muaji agjërimi për hir të Allahut."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "De vooravond van het Ramadanfeest (Eid al-Fitr) is de laatste dag van de maand Ramadan, waarop nog wordt gevast. De volgende dag, de eerste dag van Shawwal, markeert het begin van het Ramadanfeest, het Feest van het Verbreken van het Vasten na een maand vasten voor God."
         }
       }
     },
@@ -165,6 +649,50 @@
         "tr": {
           "review": "belegt",
           "body": "Ramazan Bayramı, Şevval ayının ilk üç günüdür ve 'fıtır bayramı (iftar bayramı)' olarak da anılır: bir ay boyunca Allah için tutulan orucun ardından gelen 'genel iftar ziyafeti' hükmündedir. İlk günü, oruca son verilmesini simgeler; bu günlerde oruç tutmak, günler yeme, içme ve sevinç günleri olduğu için tahrîmen mekruhtur."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Das Ramadanfest umfasst die ersten drei Tage des Monats Schawwal und wird auch als „Fest des Fastenbrechens“ (Eid al-Fitr) bezeichnet. Es ist das Fest des Fastenbrechens nach einem Monat des Fastens um Gottes willen. An diesen Festtagen ist das Fasten stark verpönt (tahrîmen mekruh), da sie Tage des Essens, Trinkens und der Freude sind."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Ramadan Feast (Eid al-Fitr) comprises the first three days of the month of Shawwal and is also known as the “Feast of Breaking the Fast.” It is the feast that follows a month of fasting for God. Fasting on these days is strongly disliked (tahrimi makruh), since they are days of eating, drinking, and joy."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La fête du Ramadan (Aïd al-Fitr) comprend les trois premiers jours du mois de Shawwal et est aussi appelée « fête de la rupture du jeûne » : elle est considérée comme le « grand festin de la rupture du jeûne » qui suit un mois de jeûne pour Dieu. Son premier jour symbolise la fin du jeûne ; jeûner ces jours-là est fortement déconseillé (makruh tahrimi), car ce sont des jours de nourriture, de boisson et de joie."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Праздник Рамадан (Ид аль-Фитр) охватывает первые три дня месяца Шавваль и также называется «праздником разговения»: он считается «всеобщим торжеством разговения» после месяца поста ради Аллаха. Его первый день символизирует завершение поста; поститься в эти дни настоятельно нежелательно (тахриман макрух), поскольку это дни еды, питья и радости."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "عيد الفطر يشمل الأيام الثلاثة الأولى من شهر شوال ويُعرف أيضًا بـ'عيد الفطر': وهو بمثابة 'وليمة الإفطار العامة' بعد شهر من الصيام لله. ويرمز يومه الأول إلى انتهاء الصيام؛ ويُكره تحريمًا صيام هذه الأيام لأنها أيام أكل وشرب وفرح."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "عید الفطر شوال کے مہینے کے پہلے تین دنوں پر مشتمل ہے اور اسے 'فطر کی عید' بھی کہا جاتا ہے: یہ ایک مہینے تک اللہ کے لیے رکھے گئے روزوں کے بعد آنے والی 'عمومی افطار ضیافت' کی حیثیت رکھتی ہے۔ اس کا پہلا دن روزے کے اختتام کی علامت ہے؛ ان دنوں روزہ رکھنا تحریمًا مکروہ ہے کیونکہ یہ کھانے پینے اور خوشی منانے کے دن ہیں۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Idul Fitri mencakup tiga hari pertama bulan Syawal dan juga dikenal sebagai 'hari raya berbuka': ia berstatus sebagai 'perjamuan berbuka bersama' setelah sebulan penuh berpuasa karena Allah. Hari pertamanya melambangkan berakhirnya puasa; berpuasa pada hari-hari ini sangat dimakruhkan (makruh tahrim) karena hari-hari ini adalah hari makan, minum, dan bersukacita."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "ঈদুল ফিতর শাওয়াল মাসের প্রথম তিন দিন নিয়ে গঠিত এবং একে 'ফিতরের ঈদ'ও বলা হয়: এটি এক মাস আল্লাহর জন্য রোজা রাখার পর আসা 'সাধারণ ইফতার ভোজ' মর্যাদা রাখে। এর প্রথম দিন রোজার সমাপ্তির প্রতীক; এই দিনগুলোতে রোজা রাখা তাহরিমান মাকরুহ, কারণ এগুলো খাওয়া-দাওয়া ও আনন্দের দিন।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Ramazan bayramı Şəvval ayının ilk üç günüdür və 'fitr bayramı' olaraq da anılır: bir ay boyu Allah üçün tutulan orucdan sonra gələn 'ümumi iftar ziyafəti' hökmündədir. İlk günü orucun sona çatmasını simvolizə edir; bu günlərdə oruc tutmaq, günlər yemə-içmə və sevinc günləri olduğu üçün təhrimən məkruhdur."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Fitri Bajrami përfshin tri ditët e para të muajit Sheval dhe njihet edhe si 'bajrami i çeljes së agjërimit': konsiderohet si 'gostia e përgjithshme e iftarit' pas një muaji agjërimi për hir të Allahut. Dita e parë simbolizon përfundimin e agjërimit; agjërimi në këto ditë është i papëlqyeshëm në shkallë të lartë (mekruh tahrimi), pasi janë ditë ngrënieje, pirjeje dhe gëzimi."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "Het Ramadanfeest (Eid al-Fitr) omvat de eerste drie dagen van de maand Shawwal en wordt ook wel het Feest van het Verbreken van het Vasten genoemd. Het is het feest dat volgt op een maand vasten voor God. Vasten op deze dagen is sterk afkeurenswaardig (tahrimi makroeh), omdat het dagen van eten, drinken en vreugde zijn."
         }
       }
     },
@@ -175,6 +703,50 @@
         "tr": {
           "review": "belegt",
           "body": "Kurban Bayramı, Zilhicce ayının 10-13. günleri olmak üzere dört gündür. Allah için kurbanların kesildiği bu günler 'ziyafet günleri'dir; Hz. Peygamber teşrik günlerinin 'yeme, içme ve Allah'ı anma günleri' olduğunu belirtmiştir. Bu günlerde oruç tutmak tahrîmen mekruhtur."
+        },
+        "de": {
+          "review": "muttersprachlich",
+          "body": "Das Opferfest umfasst vier Tage, den 10. bis 13. Tag des Monats Zilhicce (Dhu al-Hijjah). Diese Tage, an denen Opfertiere als Opfer für Gott geschlachtet werden, sind Festtage. Der Prophet bezeichnete die Tage von Teschrik als „Tage des Essens, Trinkens und des Gedenkens an Gott“. An diesen Tagen zu fasten ist stark verpönt (tahrîmen mekruh)."
+        },
+        "en": {
+          "review": "muttersprachlich",
+          "body": "The Feast of Sacrifice (Eid al-Adha) spans four days, from the 10th to the 13th of Dhu al-Hijjah. These are feast days on which sacrificial animals are offered to God. The Prophet described the Days of Tashriq as “days of eating, drinking, and remembrance of God.” Fasting on these days is strongly disliked (tahrimi makruh)."
+        },
+        "fr": {
+          "review": "vorläufig",
+          "body": "La fête du Sacrifice (Aïd al-Adha) s'étend sur quatre jours, du 10 au 13 Dhou al-Hijja. Ces jours, où des sacrifices sont offerts pour Dieu, sont des « jours de festin » ; le Prophète a décrit les jours de Tashriq comme des « jours de nourriture, de boisson et d'évocation de Dieu ». Jeûner ces jours-là est fortement déconseillé (makruh tahrimi)."
+        },
+        "ru": {
+          "review": "vorläufig",
+          "body": "Праздник Жертвоприношения (Ид аль-Адха) длится четыре дня — с 10 по 13 число месяца Зуль-хиджа. Эти дни, в которые приносятся жертвы ради Аллаха, являются «днями пиршества»; Пророк назвал дни ташрик «днями еды, питья и поминания Аллаха». Поститься в эти дни настоятельно нежелательно (тахриман макрух)."
+        },
+        "ar": {
+          "review": "vorläufig",
+          "body": "عيد الأضحى يمتد أربعة أيام، من العاشر إلى الثالث عشر من ذي الحجة. وهذه الأيام التي تُذبح فيها الأضاحي لله هي 'أيام أكل وشرب'؛ وقد وصف النبي ﷺ أيام التشريق بأنها 'أيام أكل وشرب وذكر لله'. ويُكره تحريمًا صيام هذه الأيام."
+        },
+        "ur": {
+          "review": "vorläufig",
+          "body": "عید الاضحی ذوالحجہ کی 10 سے 13 تاریخ تک، یعنی چار دنوں پر مشتمل ہے۔ یہ وہ دن ہیں جن میں اللہ کے لیے قربانیاں کی جاتی ہیں اور انہیں 'ضیافت کے دن' کہا جاتا ہے؛ نبی کریم ﷺ نے ایامِ تشریق کو 'کھانے پینے اور اللہ کے ذکر کے دن' قرار دیا ہے۔ ان دنوں میں روزہ رکھنا تحریمًا مکروہ ہے۔"
+        },
+        "id": {
+          "review": "vorläufig",
+          "body": "Idul Adha berlangsung selama empat hari, yaitu tanggal 10 hingga 13 Dzulhijjah. Hari-hari ini, ketika kurban disembelih karena Allah, adalah 'hari-hari perjamuan'; Nabi menyebut hari-hari tasyrik sebagai 'hari-hari makan, minum, dan mengingat Allah.' Berpuasa pada hari-hari ini sangat dimakruhkan (makruh tahrim)."
+        },
+        "bn": {
+          "review": "vorläufig",
+          "body": "ঈদুল আজহা চার দিন স্থায়ী হয়, অর্থাৎ জিলহজ মাসের ১০ থেকে ১৩ তারিখ পর্যন্ত। আল্লাহর জন্য কুরবানি দেওয়া এই দিনগুলো 'ভোজের দিন'; নবী (সা.) আইয়ামে তাশরিককে 'খাওয়া-দাওয়া ও আল্লাহর স্মরণের দিন' বলে অভিহিত করেছেন। এই দিনগুলোতে রোজা রাখা তাহরিমান মাকরুহ।"
+        },
+        "az": {
+          "review": "vorläufig",
+          "body": "Qurban bayramı Zilhiccə ayının 10-13-cü günləri olmaqla dörd gündür. Allah üçün qurbanların kəsildiyi bu günlər 'ziyafət günləri'dir; Peyğəmbər təşriq günlərinin 'yemə-içmə və Allahı anma günləri' olduğunu bildirmişdir. Bu günlərdə oruc tutmaq təhrimən məkruhdur."
+        },
+        "sq": {
+          "review": "vorläufig",
+          "body": "Kurban Bajrami zgjat katër ditë, nga dita 10 deri në 13 të muajit Dhulhixhxhe. Këto ditë, në të cilat theren kurbanet për hir të Allahut, janë 'ditë gostie'; i Dërguari i ka përshkruar ditët e teshrikut si 'ditë ngrënieje, pirjeje dhe përkujtimi të Allahut'. Agjërimi në këto ditë është i papëlqyeshëm në shkallë të lartë (mekruh tahrimi)."
+        },
+        "nl": {
+          "review": "muttersprachlich",
+          "body": "Het Offerfeest (Eid al-Adha) beslaat vier dagen, van de 10e tot en met de 13e van Dhoel-Hidjdja. Deze dagen, waarop offerdieren voor God worden geslacht, zijn feestdagen. De Profeet noemde de dagen van Tashriq ‘dagen van eten, drinken en het gedenken van God’. Vasten op deze dagen is sterk afkeurenswaardig (tahrimi makroeh)."
         }
       }
     }
