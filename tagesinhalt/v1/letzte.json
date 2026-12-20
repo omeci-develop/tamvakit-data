@@ -2,6 +2,25 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-20T05:19:01Z",
+   "ayet": {
+    "fundstelle": "(Yûnus, 10/6)",
+    "text": "\"Şüphesiz gece ve gündüzün ardarda değişmesinde, Allah'ın göklerde ve yeryüzünde yarattığı şeylerde, Allah'a karşı gelmekten sakınan bir toplum için pek çok deliller vardır.\""
+   },
+   "datum": "2026-12-20",
+   "dua": {
+    "fundstelle": "(Müslim, \"Mesâcid\", 135, 136)",
+    "text": "\"Allah'ım selâm sensin. Selâmet ve esenlik sendendir. Ey azamet ve kerem sahibi Allahım, sen hayır ve bereketi çok olansın.”"
+   },
+   "hadis": {
+    "fundstelle": "(İbn Mâce, “Zühd” , 23)",
+    "text": "“Sevabı en çabuk olan taat, yakın akrabaları gözetmektir.”"
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 354
+  },
+  {
    "abgerufen": "2026-12-19T05:28:15Z",
    "ayet": {
     "fundstelle": "(Yûnus, 10/37)",
