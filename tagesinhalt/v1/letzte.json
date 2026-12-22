@@ -2,6 +2,21 @@
  "schema": 1,
  "tage": [
   {
+   "abgerufen": "2026-12-22T06:51:56Z",
+   "ayet": {
+    "fundstelle": "(Yûnus, 10/7-8)",
+    "text": "\"Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.\""
+   },
+   "datum": "2026-12-22",
+   "hadis": {
+    "fundstelle": "(Müslim, “Îmân”, 168; Tirmizî, “Birr”,79)",
+    "text": "“Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.\""
+   },
+   "quelle": "Diyanet İşleri Başkanlığı",
+   "schema": 1,
+   "tagImJahr": 356
+  },
+  {
    "abgerufen": "2026-12-20T05:19:01Z",
    "ayet": {
     "fundstelle": "(Yûnus, 10/6)",
